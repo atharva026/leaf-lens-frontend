@@ -12,7 +12,8 @@ export function Footer() {
     <p>Photos and keys are never stored. AI guidance only confirm with a local agronomist.</p>
     
     <div>
-      <Link href="#faq">Privacy</Link>
+      <Link href="/privacy-policy">Privacy</Link>
+      <Link href="/terms">Terms</Link>
       <Link href="https://github.com/atharva026/leaf-lens-frontend" target="_blank" rel="noreferrer">Source</Link>
       <span>© 2026 LeafLens</span>
     </div>

@@ -548,6 +548,79 @@ footer a:hover {
   color: var(--accent)
 }
 
+.legal-page {
+  padding: 34px 32px 100px;
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.legal-back:hover {
+  color: var(--accent)
+}
+
+.legal-heading {
+  max-width: 700px;
+  padding: 72px 0 54px;
+}
+
+.legal-heading .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legal-heading h1 {
+  font-size: clamp(48px, 7vw, 82px);
+  margin: 18px 0 22px;
+}
+
+.legal-heading p {
+  max-width: 590px;
+  color: var(--text-secondary);
+  font-size: 17px;
+}
+
+.legal-heading small {
+  display: block;
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.legal-content {
+  max-width: 780px;
+  border-top: 1px solid var(--border);
+}
+
+.legal-content section {
+  padding: 34px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.legal-content h2 {
+  margin: 0 0 14px;
+  font-size: 25px;
+  letter-spacing: -.04em;
+}
+
+.legal-content p {
+  max-width: 700px;
+  margin: 0 0 14px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.legal-content p:last-child {
+  margin-bottom: 0
+}
+
 /* .analyze-page {
   padding: 50px 64px 100px
 } */
@@ -1280,6 +1353,14 @@ footer a:hover {
 
   footer>div {
     gap: 15px
+  }
+
+  .legal-page {
+    padding: 28px 20px 72px
+  }
+
+  .legal-heading {
+    padding: 56px 0 40px
   }
 
   /* .analyze-page {
