@@ -1,11 +1,11 @@
-import { Leaf } from "lucide-react"
+import Image from "next/image"
 import Link from "next/link"
 
 export function Footer() {
   return <footer>
     <Link className="logo" href="/">
-      <span className="logo-mark">
-        <Leaf size={17} />
+      <span>
+        <Image src="/images/logo.webp" alt="" width={24} height={24} />
       </span>LeafLens
     </Link>
     

@@ -1,4 +1,5 @@
-import { ArrowLeft, Leaf } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import type { LegalDocument } from '@/constants/legal'
 
@@ -13,7 +14,7 @@ export function LegalPage({ document }: LegalPageProps) {
         <ArrowLeft size={16} /> Back to LeafLens
       </Link>
       <header className="legal-heading">
-        <span className="eyebrow"><Leaf size={13} /> {document.eyebrow}</span>
+        <span className="eyebrow"><Image src="/images/logo.webp" alt="" width={24} height={24} /> {document.eyebrow}</span>
         <h1>{document.title}</h1>
         <p>{document.intro}</p>
         <small>Last updated {document.updated}</small>

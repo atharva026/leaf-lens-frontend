@@ -88,16 +88,6 @@ footer {
   letter-spacing: -.04em
 }
 
-.logo-mark {
-  display: grid;
-  place-items: center;
-  width: 31px;
-  height: 31px;
-  border-radius: 10px;
-  background: var(--accent);
-  color: white
-}
-
 .nav {
   display: flex;
   align-items: center;
